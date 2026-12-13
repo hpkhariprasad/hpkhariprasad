@@ -171,7 +171,7 @@ Over the last two years I've moved into **AI-driven engineering** — designing 
 <h2 id="activity">📌 Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/hpkhariprasad/Demoflick/pull/3) in [hpkhariprasad/Demoflick](https://github.com/hpkhariprasad/Demoflick)
+1. 🚀 Published release [v2.0.0](https://github.com/hpkhariprasad/RagEval.NET/releases/tag/v2.0.0) in [hpkhariprasad/RagEval.NET](https://github.com/hpkhariprasad/RagEval.NET)
 <!--END_SECTION:activity-->
 
 <br/>
